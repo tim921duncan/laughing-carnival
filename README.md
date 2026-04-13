@@ -73,7 +73,3 @@ Run tests:
 python -m pip install -e .
 python -m unittest discover -s tests -v
 ```
-
-## Why This Repo Exists
-
-The project theme is intentionally whimsical. The real goal is to give you a safe playground for practicing GitHub operations on a repository that feels realistic enough to be useful.
